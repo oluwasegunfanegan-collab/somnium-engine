@@ -1,0 +1,1 @@
+"""Example batteries for the SOMNIUM engine."""
