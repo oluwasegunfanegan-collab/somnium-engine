@@ -1,0 +1,6 @@
+{
+  "include": ["somnium", "tests", "examples"],
+  "extraPaths": ["."],
+  "reportMissingImports": "error",
+  "pythonVersion": "3.10"
+}
